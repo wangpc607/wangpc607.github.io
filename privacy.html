@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hidden Hue (藏色)</title>
+  <style>
+    :root {
+      --bg: #0f1219;
+      --card: #181c26;
+      --text: #e6eaf2;
+      --muted: #9aa4b8;
+      --accent: #58a6ff;
+      --border: #2a3142;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fb;
+        --card: #ffffff;
+        --text: #1c2230;
+        --muted: #5a657d;
+        --accent: #1d6fe2;
+        --border: #dde3ee;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Noto Sans SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0; font-size: 1.6rem; }
+    h2 { margin-top: 28px; font-size: 1.15rem; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+    }
+    .lang-switch button {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1 id="page-title">Privacy Policy — Hidden Hue</h1>
+        <div class="meta">Package: com.wpcstudio.hiddenhue · Last updated: December 18, 2026</div>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-zh" onclick="setLang('zh')">中文</button>
+      </div>
+    </header>
+
+    <section id="content-en">
+      <p>This Privacy Policy explains how <strong>Hidden Hue</strong> (also known as <em>藏色</em>, package ID <code>com.wpcstudio.hiddenhue</code>) collects, uses, and protects information when you play the game.</p>
+
+      <h2>1. Information We Do Not Collect</h2>
+      <p>Hidden Hue does not require account registration and does not collect personally identifiable information such as your name, email address, phone number, photos, contacts, or precise GPS location. Your game progress and preferences (sound and haptics settings) are stored locally on your device.</p>
+
+      <h2>2. Analytics Data (Unity Analytics)</h2>
+      <p>To understand level difficulty, improve puzzle balance, and fix stability issues, Hidden Hue uses <strong>Unity Analytics</strong> (provided by Unity Technologies). Unity Analytics may collect non-personal gameplay and technical data, including:</p>
+      <ul>
+        <li>Gameplay events (such as level started, completed, failed, restarted, move count, completion time, and tool usage like undo or extra tube).</li>
+        <li>Basic device and technical information (such as device model, OS version, app version, country/region derived from IP address, and anonymized installation identifier).</li>
+      </ul>
+      <p>This data is used solely to improve the game experience and is never sold to third parties. For more details on how Unity processes data, please see the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a>.</p>
+
+      <h2>3. Advertising</h2>
+      <p>The current closed-testing version of Hidden Hue does not display third-party advertisements. If optional rewarded video advertisements are introduced in a future update, this Privacy Policy will be updated beforehand and required consent prompts will be presented in the app.</p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Hidden Hue is not directed at children under the age of 13 (or the minimum age required in your jurisdiction), and we do not knowingly collect personal data from children. If you believe a child has provided personal information, please contact us so we can address it promptly.</p>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>Local game progress can be deleted at any time by clearing the app data or uninstalling Hidden Hue from your device. For inquiries regarding analytics data collected via Unity Analytics, please contact us using the email below.</p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact the developer at: <a href="mailto:wpcstudio2026@gmail.com">wpcstudio2026@gmail.com</a>.</p>
+    </section>
+
+    <section id="content-zh" class="hidden">
+      <p>本隐私政策说明 <strong>藏色（Hidden Hue）</strong>（包名 <code>com.wpcstudio.hiddenhue</code>）在您游玩期间如何收集、使用和保护相关信息。</p>
+
+      <h2>1. 我们不收集的信息</h2>
+      <p>本游戏无需注册账号，不收集您的姓名、电子邮箱、电话号码、相册、通讯录或精确地理位置等个人身份信息。您的关卡进度与设置（音效、震动）仅保存在您的设备本地。</p>
+
+      <h2>2. 数据统计（Unity Analytics）</h2>
+      <p>为了评估关卡难度曲线、优化益智体验并排查稳定性问题，本游戏接入了 Unity Technologies 提供的 <strong>Unity Analytics</strong>。该服务会收集不包含个人身份信息的玩法与技术数据，包括：</p>
+      <ul>
+        <li>基础玩法事件（如关卡开始、过关、失败、重开、步数、用时、撤销与加管的使用情况）。</li>
+        <li>基础设备与技术信息（如设备型号、系统版本、应用版本、由 IP 推断的国家/地区以及匿名化的安装标识符）。</li>
+      </ul>
+      <p>上述数据仅用于改进游戏品质，不会出售给任何第三方。关于 Unity 处理数据的详情，请参阅 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 玩家与用户隐私政策</a>。</p>
+
+      <h2>3. 广告说明</h2>
+      <p>当前封闭测试版本不包含第三方广告。如后续版本引入可选激励视频广告，我们会提前更新本政策，并在应用内按法规要求提供相应的隐私同意选项。</p>
+
+      <h2>4. 儿童隐私</h2>
+      <p>本游戏并非面向 13 周岁以下儿童（或您所在司法辖区规定的最低年龄）设计，我们不会有意收集儿童的个人信息。如您发现有儿童提供了个人信息，请联系我们及时处理。</p>
+
+      <h2>5. 数据保留与删除</h2>
+      <p>您可随时通过清除应用数据或卸载本游戏来删除保存在设备本地的进度。如对 Unity Analytics 收集的统计数据有疑问或删除需求，请通过下方邮箱联系我们。</p>
+
+      <h2>6. 政策更新</h2>
+      <p>我们可能会不定期更新本隐私政策，更新后的版本将在本页面发布并注明最新的生效日期。</p>
+
+      <h2>7. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问，请联系开发者：<a href="mailto:wpcstudio2026@gmail.com">wpcstudio2026@gmail.com</a>。</p>
+    </section>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-zh').classList.toggle('hidden', lang !== 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.getElementById('page-title').textContent =
+        lang === 'en' ? 'Privacy Policy — Hidden Hue' : '隐私政策 — 藏色 (Hidden Hue)';
+    }
+  </script>
+</body>
+</html>
